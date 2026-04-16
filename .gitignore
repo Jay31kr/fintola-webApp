@@ -6,8 +6,6 @@ dist
 build
 
 # env files
-.env
-.env.*
 !.env.example
 
 # logs
@@ -22,8 +20,8 @@ yarn-error.log*
 Thumbs.db
 
 # editor
-.vscode
 .idea
 
 # vite
 .vite
+config.bat
